@@ -1,0 +1,7 @@
+﻿{
+  "kl_2_passes_project_dir": "C:\\Users\\binada\\PycharmProjects\\kl_2_passes_batch_run",
+  "data_source_dir": "C:\\Users\\binada\\PycharmProjects\\eeg_kl_batcher\\input",
+  "batch_configs_source_dir": "C:\\Users\\binada\\PycharmProjects\\eeg_kl_batcher\\output\\config",
+  "taks_source_dir": "C:\\Users\\binada\\Desktop\\MediatorRun\\taks",
+  "output_root": "C:\\Users\\binada\\PycharmProjects\\EEG_kl_wrapper\\output"
+}
