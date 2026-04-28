@@ -14,8 +14,6 @@ def _touch(path: Path, content: str = "x"):
 def _write_minimal_valid_two_pass_output(two_pass_output: Path):
     _touch(two_pass_output / "archive" / "x.txt")
     _touch(two_pass_output / "candidates_union.csv")
-    _touch(two_pass_output / "pattern_support_by_batch.json", "{}")
-    _touch(two_pass_output / "pattern_hz_by_batch.json", "{}")
     _touch(two_pass_output / "sequence_result.json", "{}")
     _touch(
         two_pass_output / "patterns_support_tot_pop.csv",

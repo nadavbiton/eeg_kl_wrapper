@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import shutil
 from pathlib import Path
@@ -9,14 +9,10 @@ EXPECTED_FILES = [
     "patterns_support_tot_pop.csv",
     "results_hz_tot_pop.csv",
     "sequence_result.json",
-    "pattern_support_by_batch.json",
-    "pattern_hz_by_batch.json",
 ]
 
 ARCHIVE_ONLY_FILES = [
     "candidates_union.csv",
-    "pattern_support_by_batch.json",
-    "pattern_hz_by_batch.json",
 ]
 
 
@@ -50,3 +46,4 @@ def collect_run_outputs(two_pass_output_dir: Path, dest_dir: Path) -> list[str]:
         shutil.rmtree(archive_dst)
 
     return warnings
+

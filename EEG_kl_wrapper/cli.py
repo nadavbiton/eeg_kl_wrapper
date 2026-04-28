@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import argparse
 import shutil
@@ -14,7 +14,6 @@ from .outputs import collect_run_outputs
 from .run2passes import enforce_run_config, run_sequence
 from .selection import prompt_multi_select
 from .staging import find_config_files, find_data_file, find_taks, stage_run_inputs
-from .validation import validate_output_consistency
 
 
 def parse_args() -> argparse.Namespace:
@@ -136,10 +135,6 @@ def main() -> int:
                 raise RuntimeError(f"[HardError] 2-pass sequence exit code {proc.returncode} | run_id={run_id}")
 
             warnings = collect_run_outputs(two_pass_output_dir, run_output_dir)
-            validation_errors = validate_output_consistency(run_output_dir)
-            if validation_errors:
-                reason = f"output validation failed: {'; '.join(validation_errors[:3])}"
-                fail_fast(key, start, reason)
 
             duration = round(time.time() - start, 3)
             append_run(
@@ -167,3 +162,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
